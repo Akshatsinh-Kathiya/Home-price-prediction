@@ -1,0 +1,7 @@
+# Custom Streamlit theme for this app (dark slate + orange accent)
+[theme]
+base = "dark"
+primaryColor = "#F97316"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
